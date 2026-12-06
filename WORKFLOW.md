@@ -1,191 +1,79 @@
-# Workflow Novel: Premis hingga Publikasi
+# Workflow Cerita: dari Nol sampai Publikasi
 
-Workflow ini dirancang untuk penulis yang bekerja sendiri, editor, dan agen AI. Terapkan secara iteratif: revisi tahap sebelumnya diperbolehkan, tetapi dampaknya pada outline, kanon, bab, dan materi publikasi harus ditinjau.
+Berlaku untuk semua bentuk dan genre (novel, novella, cerpen, serial, naskah, dll.). Satu-satunya pembatas: **target pembaca beserta selera mayoritasnya** ([`docs/target.md`](docs/target.md)) dan [batas keras](AGENTS.md#batas-keras).
 
-## Siklus kerja
+## Prinsip
 
-**Intake → Ideasi dan pilihan penulis → Story bible → Outline → Draf → Revisi → Validasi → Paket publikasi**
+1. **Target dulu.** Setiap keputusan isi diukur terhadap target: pembaca, rating, konvensi genre.
+2. **Satu sumber status.** `PROJECT.md` memuat tahap, target, keputusan, dan isu terbuka. Baca itu lebih dulu.
+3. **Hemat konteks.** Muat hanya `PROJECT.md`, artefak tahap berjalan, dan `LEDGER.md`. Bab lama dibaca lewat ringkasan di LEDGER; buka teks bab hanya untuk memperbaiki isu spesifik (cari dengan grep, baca bagian itu saja).
+4. **Edit, jangan tulis ulang.** Revisi dengan perubahan lokal; tulis ulang bab utuh hanya bila lebih dari 40% bermasalah. Maksimal 2 putaran per jenis revisi.
+5. **Artefak, bukan klaim.** Tahap selesai bila gerbangnya terbukti di berkas. Jangan membuat berkas kosong atau tabel yang tidak diisi.
+6. **Lapor singkat (maks 8 baris):** yang dibuat, keputusan yang dibutuhkan, risiko, langkah berikut. Jangan mengulang isi artefak.
 
-## Struktur dan identitas proyek
+## Mode
 
-Setiap cerita memiliki folder mandiri di `stories/YYYYMMDD-HHmmss-slug/` dengan timestamp UTC. Jangan pernah menggabungkan artefak dua cerita dalam satu folder.
+- **checkpoint** (default): berhenti di setiap titik keputusan K1–K4.
+- **auto** (penulis menyatakan "jalan sampai selesai"): AI memutuskan K1–K2 sendiri, mencatatnya `AI-auto` di PROJECT.md, dan terus ke K3. Tetap wajib berhenti di K4. Mode auto tidak boleh menaikkan rating di atas yang dinyatakan penulis dan tidak melonggarkan batas keras.
+
+## Titik keputusan (penulis)
+
+| K | Keputusan | Setelah tahap |
+|---|---|---|
+| K1 | Pilih konsep, target, rating | T1 |
+| K2 | Setujui bible dan outline | T3 |
+| K3 | Setujui naskah akhir | T6 |
+| K4 | Setujui paket rilis dan izin tindakan eksternal | T7 |
+
+## Struktur proyek
+
+`stories/YYYYMMDD-HHmmss-slug/` (UTC), satu folder per cerita, tidak pernah dicampur. Bila folder ada, tambahkan akhiran angka terkecil yang bebas.
 
 ```text
-stories/YYYYMMDD-HHmmss-slug/
-├── 00-project.md
-├── 01-brief.md
-├── 02-idea-bank.md
-├── 03-decision-log.md
-├── idea-batches/
-│   └── batch-01.md
-├── 04-story-bible.md       # dibuat setelah arah/ide dipilih
-├── 05-outline.md           # dibuat setelah story bible
-├── chapters/               # satu berkas per bab/segmen
-├── editorial/
-│   ├── continuity-ledger.md
-│   ├── issue-log.md
-│   └── reports/
-└── publishing/
-    └── package.md
+PROJECT.md  CONCEPTS.md  BIBLE.md  OUTLINE.md  LEDGER.md  PUBLISH.md
+chapters/NN-slug.md
 ```
 
-Salin starter dari `templates/` sesuai tahap; jangan buat file kosong hanya untuk melengkapi struktur. `02-idea-bank.md` adalah indeks ringkas, sedangkan rincian skor dan konsep berada di file batch. Catat keputusan penulis di `03-decision-log.md` dan masalah yang masih terbuka di issue log.
+Salin dari [`templates/`](templates/) saat tahap membutuhkannya. Untuk permintaan lanjutan: gunakan proyek yang disebut penulis, atau satu-satunya proyek yang jelas cocok; selain itu tanya. Jangan memilih berdasarkan yang terbaru.
 
-Untuk permintaan lanjutan tanpa nama folder/ID proyek, periksa proyek yang ada. Lanjutkan hanya bila ada tepat satu proyek yang jelas cocok; jika lebih dari satu, minta penulis menentukan. Permintaan eksplisit untuk cerita baru selalu membuat folder baru. Jangan memilih berdasarkan timestamp terbaru.
+## Tahap dan gerbang
 
-Gunakan status proyek berikut di issue log atau ringkasan kerja:
+| T | Tahap | Artefak | Gerbang lulus bila |
+|---|---|---|---|
+| 0 | Intake | `PROJECT.md` | Premis asli tersimpan verbatim; target, rating, mode, dan batas konten terisi atau `TBD` yang tidak kritis |
+| 1 | Konsep | `CONCEPTS.md` | Ada pilihan eksplisit penulis (K1), atau penulis sudah membawa konsep jelas |
+| 2 | Bible | `BIBLE.md` | Konflik, tokoh (usia/dewasa), aturan dunia konsisten; kanon dibedakan dari usulan |
+| 3 | Outline | `OUTLINE.md` | Tiap bab punya tujuan, konflik, perubahan; ada akhir; kontrak pembaca terpenuhi (K2) |
+| 4 | Draf | `chapters/*`, `LEDGER.md` | Semua bab ada, tanpa placeholder, LEDGER mutakhir |
+| 5 | Revisi | `LEDGER.md` (isu) | Isu kritis dan tinggi selesai atau diterima penulis |
+| 6 | QA rilis | laporan di LEDGER | `scripts/check-story.py` bersih; kontinuitas, kecocokan rating, fakta, copyedit lulus (K3) |
+| 7 | Paket | `PUBLISH.md` | Metadata, blurb, rating, peringatan konten, hak, format cocok kanal terkini (K4) |
 
-- `belum mulai`
-- `berjalan`
-- `menunggu keputusan penulis`
-- `lulus gerbang`
-- `perlu revisi`
+### T0 Intake
+Buat folder dan `PROJECT.md`. Ajukan satu putaran pertanyaan (maks 5) hanya untuk hal yang mengubah arah: target pembaca/rating, format, batas konten, akhir. Sisanya diasumsikan, dicatat, dan ditandai.
 
-Jangan menandai tahap `lulus gerbang` jika artefak atau kriteria penerimaannya belum diperiksa. Pengecualian hanya boleh atas persetujuan penulis dan dicatat sebagai risiko.
+### T1 Konsep
+Lewati bila penulis sudah membawa konsep jelas (catat sebagai K1). Jika tidak, tulis **5** konsep yang berbeda secara substantif (konflik, pilihan tokoh, taruhan, dunia, atau bentuk) di `CONCEPTS.md`, dinilai dengan rubrik di template. Maks 2 rekomendasi. Berhenti di K1. Batch lanjutan: 3 konsep, hindari arah yang ditolak.
 
-## Tahap 0 — Intake premis dan batas kreatif
+### T2–T3 Bible dan outline
+Bible hanya memuat yang dipakai cerita. Label: **Kanon**, **Usulan**, **Belum diketahui**. Fakta yang butuh ketepatan (sejarah, medis, hukum, teknis, budaya) dipisahkan sebagai kebutuhan riset. Outline memilih struktur yang cocok (tiga babak, episodik, nonlinear, dll.) dan merancang hook serta payoff sesuai kontrak pembaca. Keduanya disetujui sekaligus di K2.
 
-**Masukan:** premis, ide, atau bahan dari penulis. Brief boleh belum lengkap.
+### T4 Draf (loop per bab)
+1. Muat: `PROJECT.md`, bagian BIBLE yang relevan, entri OUTLINE bab ini, `LEDGER.md`.
+2. Tulis `chapters/NN-slug.md` mengikuti [`templates/CHAPTER.md`](templates/CHAPTER.md).
+3. **Cek-5:** tujuan outline terpenuhi; ada perubahan keadaan/tokoh; konsisten dengan LEDGER; POV/kala/suara sama; isi tidak melebihi rating target.
+4. Perbarui LEDGER: ringkasan ≤3 baris, fakta dan timeline baru, utang cerita, isu.
+5. Bila temuan bertentangan dengan kanon atau outline, catat sebagai isu dan minta keputusan; jangan ubah kanon diam-diam.
 
-**Tindakan:**
+### T5 Revisi
+Urutan: struktur (kerjakan pada outline + LEDGER, bukan seluruh teks) → tokoh dan adegan → prosa. Catat tiap isu di LEDGER dengan lokasi, bukti, dampak, dan perbaikan. Tingkat isu: lihat [`QUALITY.md`](QUALITY.md). Umpan balik beta reader bersifat opsional dan hanya dari manusia; AI tidak boleh mengarangnya.
 
-1. Pastikan apakah ini proyek baru atau lanjutan. Untuk proyek baru, buat folder unik berdasarkan timestamp UTC dan salin [`templates/PROJECT-METADATA.md`](templates/PROJECT-METADATA.md), [`templates/PROJECT-BRIEF.md`](templates/PROJECT-BRIEF.md), [`templates/IDEA-BANK.md`](templates/IDEA-BANK.md), dan [`templates/DECISION-LOG.md`](templates/DECISION-LOG.md) sebagai `00-project.md` hingga `03-decision-log.md`.
-2. Simpan premis asli apa adanya dalam brief. Pisahkan fakta dari penulis, interpretasi AI, usulan, dan `TBD`.
-3. Identifikasi pertanyaan yang akan mengubah arah cerita, seperti pembaca sasaran, format, tema, batas konten, atau akhir yang diinginkan. Ajukan pertanyaan singkat dan terkelompok; jangan membebani penulis dengan detail yang belum diperlukan.
-4. Catat batasan genre, gaya, konten, dan materi yang tidak boleh diubah. Jika penulis memberi kebebasan luas, tandai sebagai mandat eksplorasi, bukan persetujuan atas semua pilihan.
-5. Periksa apakah premis mengandung isu usia/konten sensitif. Terapkan aturan di [`AGENTS.md`](AGENTS.md).
+### T6 QA rilis
+Jalankan `python3 scripts/check-story.py stories/<folder>`. Periksa kontinuitas terhadap LEDGER, kecocokan isi aktual dengan rating/peringatan konten, klaim faktual berdampak (sumber + tanggal akses di LEDGER), lalu copyedit. Daftar periksa: [`QUALITY.md`](QUALITY.md).
 
-**Gerbang 0:** premis dan mandat kreatif cukup jelas untuk mengembangkan opsi; batas yang kritis sudah disepakati atau pekerjaan dibatasi ke area yang aman. `TBD` yang tidak menghalangi boleh diteruskan.
+### T7 Paket dan publikasi
+Isi `PUBLISH.md`. Persyaratan kanal diverifikasi dari sumber resmi terkini; jangan mengklaim validasi tanpa pemeriksaan. AI menyiapkan materi; penulis/penerbit memutuskan kanal, harga, kontrak, tanggal, dan unggahan. Tidak ada pengiriman ke pihak luar tanpa persetujuan eksplisit K4. Setelah rilis catat versi, tanggal, kanal, errata; perubahan berikutnya adalah edisi baru, bukan menimpa tanpa jejak.
 
-## Tahap 1 — Ideasi dan pilihan penulis
+## Selesai
 
-**Artefak:** `idea-batches/batch-NN.md`, `02-idea-bank.md`, dan `03-decision-log.md`. Gunakan [`templates/IDEA-BATCH.md`](templates/IDEA-BATCH.md) dan rubrik [`docs/idea-scoring.md`](docs/idea-scoring.md).
-
-Jika penulis belum memberikan arah atau konsep spesifik yang dipilih, hasilkan batch pertama berisi **12 konsep cerita yang substantif dan berbeda**. Variasikan mesin konflik, pilihan tokoh, dunia/konteks, atau bentuk cerita—bukan sekadar mengganti nama dan latar. Setiap konsep memuat:
-
-- ID unik, judul kerja, premis/logline, konflik dan taruhan, potensi alur/karakter, pembaca atau janji genre (bila diketahui);
-- skor per dimensi, total berbobot, alasan, asumsi/ketidakpastian, dan status `🟡 DIPERTIMBANGKAN`;
-- badge `⭐ REKOMENDASI` terpisah bila berguna; rekomendasi bukan pilihan penulis.
-
-Jika sasaran pembaca/genre belum diketahui, jangan mengarangnya; nilai sementara terhadap premis dan nyatakan ketidakpastian. Jangan membuat klaim kebaruan pasar atau menjanjikan keberhasilan komersial tanpa riset.
-
-Setelah satu batch, ringkas tema dan trade-off, lalu berhenti dan minta penulis memilih ID, meminta revisi/penggabungan, atau menolak batch dan meminta batch baru. Jangan otomatis membuat batch berikutnya. Batch lanjutan berada di file baru, umumnya 8 konsep yang menghindari arah yang ditolak. Jangan mengubah ide menjadi kanon atau melanjutkan story bible/outline sebelum penulis memilih secara eksplisit. Jika penulis telah memberi konsep yang jelas dan meminta langsung mengembangkannya, konfirmasikan apakah konsep itu pilihan final; jangan memaksa batch yang tidak diperlukan.
-
-**Gerbang 1:** terdapat pilihan konsep yang eksplisit dari penulis, atau penulis secara eksplisit meminta proses tanpa pemilihan ide/batch. Catat pilihan dan alasan (jika tersedia) pada decision log; ide lain yang tidak dipilih tetap `🟡 DIPERTIMBANGKAN` kecuali ditolak secara eksplisit.
-
-### Arah cerita dan kontrak pembaca
-
-Setelah pilihan dibuat, tetapkan atau tandai sebagai `TBD`:
-
-- pembaca sasaran dan ekspektasi genre/subgenre (boleh campuran);
-- format dan kisaran panjang sebagai perkiraan;
-- janji cerita: pengalaman, konflik, dan daya tarik utama bagi pembaca;
-- tema, nada, sudut pandang, kala, serta batas konten;
-- posisi pasar dan pembanding opsional. Pembanding hanya untuk menyatakan perbedaan/ekspektasi umum, bukan meniru suara atau menyalin elemen khas.
-
-Penulis menyetujui arah atau menandainya sebagai hipotesis sebelum fondasi cerita dikunci.
-
-## Tahap 2 — Story bible dan fondasi cerita
-
-**Artefak:** salinan [`templates/STORY-BIBLE.md`](templates/STORY-BIBLE.md) sebagai `04-story-bible.md`.
-
-Bangun hanya detail yang mendukung cerita: hook, konflik, tokoh, hubungan, dunia/latar, aturan, timeline, tema, suara naratif, serta hal yang sengaja dibiarkan misterius. Tandai unsur sebagai:
-
-- **Kanon:** disetujui penulis atau telah dinyatakan sebagai fakta cerita.
-- **Usulan:** pilihan yang menunggu persetujuan.
-- **Belum diketahui:** belum diputuskan atau sengaja tidak dijelaskan.
-
-Untuk elemen yang membutuhkan ketepatan (misalnya sejarah, medis, hukum, teknologi, budaya), pisahkan kebutuhan riset dari fakta kanon. Jangan mengisi kekosongan dengan detail faktual yang belum diverifikasi.
-
-**Gerbang 2:** fondasi mendukung premis, motivasi tokoh dapat dipahami, aturan penting tidak saling bertentangan, dan keputusan besar telah dikonfirmasi.
-
-## Tahap 3 — Arsitektur dan outline
-
-**Artefak:** salinan [`templates/OUTLINE.md`](templates/OUTLINE.md) sebagai `05-outline.md`.
-
-Pilih struktur yang sesuai cerita—tiga babak, episodik, nonlinear, ensemble, novella, atau bentuk lain. Struktur adalah alat, bukan aturan genre. Rancang:
-
-- perubahan utama cerita dan pertanyaan dramatik;
-- titik balik, eskalasi, klimaks, resolusi, dan akhir sesuai niat penulis;
-- alur karakter dan hubungan;
-- subplot dan hubungan sebab-akibat;
-- urutan bab/adegan dengan tujuan, konflik, perubahan, dan kaitan ke alur utama.
-
-Periksa bahwa setiap bagian penting memiliki sebab, konsekuensi, dan kontribusi. Pertahankan ruang untuk penemuan saat drafting, tetapi tandai area improvisasi agar kontinuitas tetap terjaga.
-
-**Gerbang 3:** cerita memiliki arah dan akhir sementara yang memuaskan mandat; tidak ada konflik struktural utama yang belum disepakati. Penulis menyetujui outline atau secara eksplisit memilih drafting eksploratif.
-
-## Tahap 4 — Drafting
-
-**Artefak:** satu berkas per bab/segmen di `chapters/`, menggunakan [`templates/CHAPTER.md`](templates/CHAPTER.md) sebagai panduan.
-
-1. Tulis sesuai rencana bab, POV, kala, suara, dan sasaran adegan.
-2. Prioritaskan draf utuh dan konsisten daripada pemolesan kalimat berulang.
-3. Setelah bab, cek motivasi, kontinuitas lokal, transisi, serta perubahan situasi/karakter.
-4. Catat keputusan kanon baru pada story bible/continuity ledger, pertanyaan pada issue log, dan pilihan penulis pada decision log. Gunakan [`templates/CONTINUITY-LEDGER.md`](templates/CONTINUITY-LEDGER.md) dan [`templates/ISSUE-LOG.md`](templates/ISSUE-LOG.md).
-5. Jika cerita menemukan arah lebih kuat, usulkan perubahan dan dampaknya; revisi bible/outline setelah disetujui.
-
-**Gerbang 4:** semua bagian yang direncanakan memiliki draf atau status terbuka yang jelas; alur dapat dibaca dari awal hingga akhir; tidak ada placeholder yang disamarkan sebagai prosa final.
-
-## Tahap 5 — Revisi mandiri dan revisi struktural
-
-**Artefak:** draf revisi, laporan editorial, dan issue log. Simpan laporan di `editorial/reports/`.
-
-Lakukan berurutan:
-
-1. **Revisi struktural:** premis, plot, kausalitas, pacing, akhir, subplot, dan konsistensi nada.
-2. **Revisi karakter:** tujuan, pilihan, perubahan, hubungan, dan suara yang berbeda.
-3. **Revisi adegan/bab:** fungsi adegan, konflik, perubahan keadaan, eksposisi, dan transisi.
-4. **Revisi prosa:** kejelasan, ritme, repetisi, dialog, diksi, serta konsistensi POV/kala.
-
-Gunakan [`templates/EDITORIAL-REPORT.md`](templates/EDITORIAL-REPORT.md). Prioritaskan isu berdasarkan dampak (kritis/tinggi/sedang/rendah) dan tunjukkan bukti spesifik. Pisahkan temuan objektif dari selera. Jangan menerapkan perubahan besar otomatis tanpa persetujuan.
-
-**Gerbang 5:** isu kritis dan tinggi ditangani atau secara sadar diterima penulis; revisi tidak merusak kanon, suara, atau tujuan cerita.
-
-## Tahap 6 — Kontinuitas, riset, dan sensitivitas
-
-**Artefak:** `editorial/continuity-ledger.md`, catatan sumber, dan laporan pemeriksaan yang relevan.
-
-- Cocokkan timeline, usia, lokasi, benda, luka, pengetahuan tokoh, hubungan, aturan dunia, dan detail berulang.
-- Verifikasi klaim faktual yang berdampak pada kredibilitas. Catat sumber, tanggal akses, klaim yang didukung, dan keterbatasannya.
-- Periksa representasi dan materi sensitif sesuai sasaran pembaca dan niat penulis. Ini adalah pemeriksaan untuk menemukan risiko dan pilihan revisi, bukan sertifikasi atau pengganti pembaca ahli.
-- Pastikan klasifikasi usia dan peringatan konten sejalan dengan naskah aktual, target, wilayah, dan kanal distribusi.
-
-**Gerbang 6:** kontradiksi yang mengganggu sudah diperbaiki atau didokumentasikan; klaim penting terverifikasi/ditandai; risiko konten dan klasifikasi ditinjau.
-
-## Tahap 7 — Beta reader dan iterasi
-
-**Masukan opsional:** pembaca beta/editor manusia. AI tidak boleh mengarang respons pembaca.
-
-Kelompokkan umpan balik berdasarkan pola, bukan sekadar jumlah suara. Bedakan:
-
-- kebingungan yang konsisten;
-- respons emosional dan bagian yang berkesan;
-- ekspektasi genre/pembaca;
-- preferensi individu;
-- usulan solusi (boleh ditolak).
-
-Catat keputusan menerima/menolak dan alasannya. Revisi kembali ke tahap yang relevan, lalu periksa efek sampingnya.
-
-**Gerbang 7:** umpan balik yang paling berdampak telah diputuskan dan keputusan revisi konsisten dengan niat penulis.
-
-## Tahap 8 — Copyedit, proof, dan kesiapan produksi
-
-**Artefak:** naskah terkunci untuk pemeriksaan akhir, laporan proof, dan salinan [`templates/PUBLISHING-PACKAGE.md`](templates/PUBLISHING-PACKAGE.md) di `publishing/package.md`.
-
-- Copyedit: tata bahasa, ejaan, tanda baca, konsistensi istilah, dan style sheet.
-- Proofread: kesalahan tersisa setelah tata letak/format final. Bila belum ada layout, nyatakan pemeriksaan sebagai proof naskah, bukan proof cetak.
-- Pastikan judul, nama, urutan bagian, hak/izin materi pihak ketiga, metadata, blurb, dan peringatan konten diperiksa penulis.
-- Validasi format keluaran terhadap persyaratan penerbit/platform yang dipilih. Jangan mengklaim validasi platform jika persyaratan terkini belum diperiksa.
-
-**Gerbang 8:** tidak ada isu kritis terbuka; berkas final dan metadata cocok; klasifikasi/izin/format telah ditinjau; penulis menyetujui versi rilis.
-
-## Tahap 9 — Publikasi dan pascapublikasi
-
-AI dapat menyiapkan deskripsi, metadata, materi promosi, dan checklist. Hanya penulis/penerbit yang memutuskan kanal, tanggal, harga, kontrak, unggah, distribusi, serta publikasi. Konfirmasi eksplisit diperlukan sebelum tindakan yang mengirimkan konten ke pihak luar.
-
-Setelah rilis, simpan nomor versi, tanggal, kanal, dan errata. Perubahan setelah rilis dicatat sebagai revisi edisi; jangan menimpa berkas final tanpa jejak versi.
-
-## Definisi selesai
-
-Proyek selesai ketika kriteria gerbang yang disepakati telah dipenuhi, keputusan tersisa dicatat, penulis menyetujui paket rilis, dan salinan final dapat diidentifikasi. “Selesai” tidak berarti jaminan penjualan, penerimaan penerbit, kepatuhan semua yurisdiksi, atau ketiadaan kesalahan.
+Selesai = gerbang T0–T7 terpenuhi, keputusan tersisa tercatat, K4 disetujui, dan versi final dapat diidentifikasi. Bukan jaminan penjualan, penerimaan penerbit, atau kepatuhan semua yurisdiksi.

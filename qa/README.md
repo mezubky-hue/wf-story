@@ -1,14 +1,5 @@
-# Log QA Workflow
+# QA Workflow
 
-Catat setiap pemeriksaan mutu repository/workflow sebagai laporan baru di `qa/reports/`; jangan menimpa laporan lama. Gunakan nama `YYYY-MM-DD-<ruang-lingkup>.md`.
+Jalankan sebelum setiap commit ke workflow: `python3 scripts/check-repo.py` (harus OK).
 
-Setiap laporan mencatat:
-
-- commit/versi atau perubahan yang diperiksa;
-- ruang lingkup dan kriteria;
-- temuan berdasarkan tingkat dampak, lokasi, dan bukti;
-- perbaikan yang dilakukan atau alasan belum diperbaiki;
-- pemeriksaan/validasi yang dijalankan dan hasilnya;
-- isu terbuka dan rekomendasi berikutnya.
-
-Laporan QA repo tidak menggantikan issue log tiap proyek cerita. Jangan masukkan naskah, data sensitif, atau materi cerita yang tidak diperlukan untuk menjelaskan temuan.
+Catat pemeriksaan bermakna sebagai laporan baru `qa/reports/YYYY-MM-DD-<lingkup>.md`; jangan menimpa laporan lama. Isi ringkas: versi/perubahan yang diperiksa, temuan (tingkat, lokasi, bukti), perbaikan, validasi dan hasilnya, isu terbuka. Jangan memasukkan materi cerita sensitif.
