@@ -15,7 +15,7 @@ Pakai konvensi genre yang dikenal pembaca target sebagai default: trope, tempo, 
 
 ## Matriks rating
 
-Label internal untuk menyelaraskan isi dengan target. Bukan klasifikasi resmi.
+Label internal untuk menyelaraskan isi dengan target. Bukan klasifikasi resmi. Nilai operasional per rating (batas tiap pengaturan) ada di [`settings/global.md`](../settings/global.md).
 
 | Rating | Seks | Kekerasan | Bahasa dan tema |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Cerita dengan banyak adegan dewasa ditargetkan 21+. Sebelum menulis adegan ekspl
 3. Persetujuan antar tokoh jelas; kekerasan seksual tidak diperlakukan sebagai erotika.
 4. Adegan mengubah hubungan, tokoh, atau alur; bukan pengulangan tanpa perubahan.
 
-Cek ulang isi aktual terhadap rating di T6. Bila ada adegan melampaui rating: turunkan intensitas, atau naikkan rating dengan persetujuan penulis.
+Tingkat eksplisit diatur `adegan-seks`, `deskripsi-tubuh`, `istilah-anatomi`, dan `vokalisasi` (default dipangkas rating; naikkan lewat `SETTINGS.md`). Cek ulang isi aktual terhadap rating di T6. Bila ada adegan melampaui rating: turunkan intensitas, atau naikkan rating dengan persetujuan penulis.
 
 ## Peringatan konten dan klasifikasi
 

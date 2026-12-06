@@ -19,6 +19,6 @@ Tiap isu di LEDGER: lokasi, bukti, dampak pada pembaca, satu opsi perbaikan. Pis
 
 **Naskah:** tiap bab/adegan berfungsi; nama, timeline, lokasi, aturan dunia cocok dengan LEDGER; ejaan, tata bahasa, format dialog, istilah konsisten; tidak ada `TBD`, `TODO`, atau catatan internal.
 
-**Target dan konten:** isi aktual sesuai rating; peringatan konten akurat; seks hanya tokoh dewasa; kontrak pembaca terpenuhi.
+**Target dan konten:** isi aktual sesuai rating dan pengaturan efektif (`--settings`); peringatan konten akurat; seks hanya tokoh dewasa; kontrak pembaca terpenuhi.
 
 **Rilis:** hak atas semua materi; nama, judul, blurb, metadata, klasifikasi ditinjau penulis; format cocok kanal terkini; versi dan cadangan tercatat; berkas final dibuka dan diperiksa.

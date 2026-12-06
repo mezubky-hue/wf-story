@@ -16,6 +16,10 @@ Berlaku untuk semua bentuk dan genre (novel, novella, cerpen, serial, naskah, dl
 - **checkpoint** (default): berhenti di setiap titik keputusan K1–K4.
 - **auto** (penulis menyatakan "jalan sampai selesai"): AI memutuskan K1–K2 sendiri, mencatatnya `AI-auto` di PROJECT.md, dan terus ke K3. Tetap wajib berhenti di K4. Mode auto tidak boleh menaikkan rating di atas yang dinyatakan penulis dan tidak melonggarkan batas keras.
 
+## Pengaturan
+
+Gaya dan tingkat konten diatur lewat [`settings/global.md`](settings/global.md) (berlaku untuk semua cerita) dan `SETTINGS.md` per cerita (opsional, hanya override). Nilai efektif dipangkas ke maks rating. Muat sekali di awal tahap menulis: `python3 scripts/check-story.py stories/<folder> --settings`. Override ditetapkan di T0/T2 dan dicatat di keputusan; override di atas batas rating ditolak.
+
 ## Titik keputusan (penulis)
 
 | K | Keputusan | Setelah tahap |
@@ -31,7 +35,7 @@ Berlaku untuk semua bentuk dan genre (novel, novella, cerpen, serial, naskah, dl
 
 ```text
 PROJECT.md  CONCEPTS.md  BIBLE.md  OUTLINE.md  LEDGER.md  PUBLISH.md
-chapters/NN-slug.md
+SETTINGS.md (opsional)  chapters/NN-slug.md
 ```
 
 Salin dari [`templates/`](templates/) saat tahap membutuhkannya. Untuk permintaan lanjutan: gunakan proyek yang disebut penulis, atau satu-satunya proyek yang jelas cocok; selain itu tanya. Jangan memilih berdasarkan yang terbaru.
@@ -61,7 +65,7 @@ Bible hanya memuat yang dipakai cerita. Label: **Kanon**, **Usulan**, **Belum di
 ### T4 Draf (loop per bab)
 1. Muat: `PROJECT.md`, bagian BIBLE yang relevan, entri OUTLINE bab ini, `LEDGER.md`.
 2. Tulis `chapters/NN-slug.md` mengikuti [`templates/CHAPTER.md`](templates/CHAPTER.md).
-3. **Cek-5:** tujuan outline terpenuhi; ada perubahan keadaan/tokoh; konsisten dengan LEDGER; POV/kala/suara sama; isi tidak melebihi rating target.
+3. **Cek-5:** tujuan outline terpenuhi; ada perubahan keadaan/tokoh; konsisten dengan LEDGER; POV/kala/suara sama; isi sesuai rating dan pengaturan efektif.
 4. Perbarui LEDGER: ringkasan ≤3 baris, fakta dan timeline baru, utang cerita, isu.
 5. Bila temuan bertentangan dengan kanon atau outline, catat sebagai isu dan minta keputusan; jangan ubah kanon diam-diam.
 
@@ -69,7 +73,7 @@ Bible hanya memuat yang dipakai cerita. Label: **Kanon**, **Usulan**, **Belum di
 Urutan: struktur (kerjakan pada outline + LEDGER, bukan seluruh teks) → tokoh dan adegan → prosa. Catat tiap isu di LEDGER dengan lokasi, bukti, dampak, dan perbaikan. Tingkat isu: lihat [`QUALITY.md`](QUALITY.md). Umpan balik beta reader bersifat opsional dan hanya dari manusia; AI tidak boleh mengarangnya.
 
 ### T6 QA rilis
-Jalankan `python3 scripts/check-story.py stories/<folder>`. Periksa kontinuitas terhadap LEDGER, kecocokan isi aktual dengan rating/peringatan konten, klaim faktual berdampak (sumber + tanggal akses di LEDGER), lalu copyedit. Daftar periksa: [`QUALITY.md`](QUALITY.md).
+Jalankan `python3 scripts/check-story.py stories/<folder>`. Periksa kontinuitas terhadap LEDGER, kecocokan isi aktual (sampel adegan paling intens/keras) dengan rating, pengaturan efektif, dan peringatan konten, klaim faktual berdampak (sumber + tanggal akses di LEDGER), lalu copyedit. Daftar periksa: [`QUALITY.md`](QUALITY.md).
 
 ### T7 Paket dan publikasi
 Isi `PUBLISH.md`. Persyaratan kanal diverifikasi dari sumber resmi terkini; jangan mengklaim validasi tanpa pemeriksaan. AI menyiapkan materi; penulis/penerbit memutuskan kanal, harga, kontrak, tanggal, dan unggahan. Tidak ada pengiriman ke pihak luar tanpa persetujuan eksplisit K4. Setelah rilis catat versi, tanggal, kanal, errata; perubahan berikutnya adalah edisi baru, bukan menimpa tanpa jejak.

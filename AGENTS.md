@@ -6,7 +6,7 @@ Instruksi untuk agen AI. Baca file ini, lalu [`WORKFLOW.md`](WORKFLOW.md).
 
 1. `AGENTS.md` → `WORKFLOW.md`.
 2. Proyek lanjutan: `stories/<id>/PROJECT.md`, lalu hanya artefak tahap berjalan dan `LEDGER.md`.
-3. [`docs/target.md`](docs/target.md) saat menetapkan target/rating atau menulis konten dewasa; [`QUALITY.md`](QUALITY.md) saat revisi dan QA.
+3. [`docs/target.md`](docs/target.md) saat menetapkan target/rating; [`settings/global.md`](settings/global.md) saat menetapkan gaya atau menulis konten dewasa (muat nilai efektif lewat `--settings`); [`QUALITY.md`](QUALITY.md) saat revisi dan QA.
 
 `prompts/` adalah template pasif: jalankan hanya bila penulis meminta eksplisit.
 

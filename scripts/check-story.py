@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """QA naskah: kelengkapan per tahap, rating, placeholder, kecocokan bab dengan outline.
 
-Pakai: python3 scripts/check-story.py stories/<folder> [--release]
+Pakai: python3 scripts/check-story.py stories/<folder> [--release] [--settings]
 --release (atau Tahap >= T6) menjadikan placeholder sebagai kegagalan.
+--settings mencetak pengaturan efektif (skema global + SETTINGS.md, dipangkas rating).
 Exit 1 bila ada kegagalan.
 """
 import re
@@ -43,6 +44,18 @@ if rm:
     rating = cand[0] if len(set(cand)) == 1 else ""
 if stage >= 1 and not rating:
     errors.append("PROJECT.md: rating belum dipilih tunggal (SU/13+/17+/21+)")
+
+# Pengaturan: SETTINGS.md (opsional) divalidasi terhadap skema global dan batas rating
+from settings import check_overrides, effective, parse_overrides, parse_schema, validate_schema
+
+schema, serrs = parse_schema()
+serrs += validate_schema(schema)
+errors += serrs
+overrides = []
+sett = read("SETTINGS.md")
+if sett is not None and not serrs:
+    overrides, oerrs = parse_overrides(sett)
+    errors += oerrs + check_overrides(schema, overrides, rating)
 
 # Kelengkapan per tahap
 need = {1: "CONCEPTS.md", 2: "BIBLE.md", 3: "OUTLINE.md", 4: "LEDGER.md", 7: "PUBLISH.md"}
@@ -91,3 +104,7 @@ if errors:
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
 print(f"OK: {d.name} T{stage}, rating {rating or '-'}, {len(chapters)} bab, {len(warns)} peringatan")
+if "--settings" in sys.argv:
+    print("Pengaturan efektif:")
+    for k, (v, note) in effective(schema, overrides, rating).items():
+        print(f"{k}={v}" + (f"  # {note}" if note else ""))

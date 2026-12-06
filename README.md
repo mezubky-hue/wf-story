@@ -17,8 +17,9 @@ Tidak ada batasan jenis atau genre. Pembatasnya adalah target pembaca (usia/rati
 | [`AGENTS.md`](AGENTS.md) | Aturan agen dan batas keras |
 | [`WORKFLOW.md`](WORKFLOW.md) | Tahap T0–T7, gerbang, loop per bab |
 | [`docs/target.md`](docs/target.md) | Target, selera mayoritas, matriks rating |
+| [`settings/global.md`](settings/global.md) | Pengaturan global gaya, bunyi, batin, konten dewasa; override per cerita di `SETTINGS.md` |
 | [`QUALITY.md`](QUALITY.md) | Tingkat isu dan daftar periksa |
-| [`templates/`](templates/) | 7 template starter |
+| [`templates/`](templates/) | 8 template starter |
 | [`scripts/`](scripts/) | `check-repo.py` (QA workflow), `check-story.py` (QA naskah) |
 | [`qa/`](qa/) | Laporan QA bertanggal |
 

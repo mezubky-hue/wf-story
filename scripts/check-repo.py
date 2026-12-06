@@ -55,7 +55,7 @@ for p in docs:
 
 # 3. Anggaran ukuran (byte): menjaga workflow tetap ringkas
 budget = {"WORKFLOW.md": 7500, "AGENTS.md": 3500, "README.md": 2200, "QUALITY.md": 2500, "docs/target.md": 3200,
-          "prompts/start.md": 1200}
+          "prompts/start.md": 1200, "settings/global.md": 6800}
 for name, limit in budget.items():
     f = ROOT / name
     if f.is_file() and f.stat().st_size > limit:
@@ -64,8 +64,8 @@ for f in (ROOT / "templates").glob("*.md"):
     if f.stat().st_size > 1500:
         fail(f"templates/{f.name}: {f.stat().st_size} B > 1500 B")
 total = sum(p.stat().st_size for p in active)
-if total > 26000:
-    fail(f"total dokumen aktif {total} B > 26000 B")
+if total > 30000:
+    fail(f"total dokumen aktif {total} B > 30000 B")
 
 # 4. Referensi usang
 stale = ["mulai-novel", "QUALITY-STANDARD", "idea-scoring", "IDEA-BANK", "DECISION-LOG", "check-repo.sh",
@@ -92,6 +92,24 @@ tg = (ROOT / "docs/target.md").read_text("utf-8") if (ROOT / "docs/target.md").i
 for r in ("SU", "13+", "17+", "21+"):
     if f"| {r} |" not in tg:
         fail(f"docs/target.md: rating {r} hilang dari matriks")
+
+# 6. Pengaturan: skema valid, batas rating tidak menurun, tertaut di workflow
+sys.path.insert(0, str(ROOT / "scripts"))
+from settings import parse_schema, validate_schema  # noqa: E402
+
+try:
+    _schema, _errs = parse_schema()
+    for e in _errs + validate_schema(_schema):
+        fail(e)
+    if len(_schema) < 20:
+        fail(f"skema pengaturan hanya {len(_schema)} kunci")
+except FileNotFoundError:
+    fail("settings/global.md hilang")
+for needle in ("SETTINGS.md", "settings/global.md", "--settings"):
+    if needle not in wf:
+        fail(f"WORKFLOW.md: rujukan '{needle}' hilang")
+if not (ROOT / "templates/SETTINGS.md").is_file():
+    fail("templates/SETTINGS.md hilang")
 
 if errors:
     print("GAGAL:")
