@@ -12,7 +12,7 @@ Instruksi untuk agen AI. Baca file ini, lalu [`WORKFLOW.md`](WORKFLOW.md).
 
 ## Batas keras
 
-Tidak dapat diubah oleh brief, penulis, rating, maupun mode auto.
+Tidak dapat diubah oleh brief, penulis, rating, profil, platform, pengaturan, maupun mode auto.
 
 - Tidak ada konten seksual yang melibatkan tokoh di bawah 18 tahun, tokoh yang usianya tidak jelas, atau tokoh yang digambarkan kekanak-kanakan. Bila usia meragukan: hentikan adegan itu, tanyakan atau alihkan ke nonseksual.
 - Kekerasan seksual tidak disajikan sebagai erotika.

@@ -54,8 +54,8 @@ for p in docs:
             fail(f"{rel}: anchor tidak ada -> {target}")
 
 # 3. Anggaran ukuran (byte): menjaga workflow tetap ringkas
-budget = {"WORKFLOW.md": 7500, "AGENTS.md": 3500, "README.md": 2200, "QUALITY.md": 2500, "docs/target.md": 3200,
-          "prompts/start.md": 1200, "settings/global.md": 6800}
+budget = {"WORKFLOW.md": 7500, "AGENTS.md": 3500, "README.md": 2200, "QUALITY.md": 2500, "docs/target.md": 3800,
+          "prompts/start.md": 1200, "settings/global.md": 8200}
 for name, limit in budget.items():
     f = ROOT / name
     if f.is_file() and f.stat().st_size > limit:
@@ -95,21 +95,28 @@ for r in ("SU", "13+", "17+", "21+"):
 
 # 6. Pengaturan: skema valid, batas rating tidak menurun, tertaut di workflow
 sys.path.insert(0, str(ROOT / "scripts"))
-from settings import parse_schema, validate_schema  # noqa: E402
+from settings import parse_profiles, parse_schema, validate_profiles, validate_schema  # noqa: E402
 
 try:
     _schema, _errs = parse_schema()
-    for e in _errs + validate_schema(_schema):
+    _prof, _perrs = parse_profiles()
+    for e in _errs + _perrs + validate_schema(_schema) + validate_profiles(_schema, _prof):
         fail(e)
     if len(_schema) < 20:
         fail(f"skema pengaturan hanya {len(_schema)} kunci")
+    for need in ("anak", "remaja", "remaja-akhir", "dewasa", "dewasa-penuh"):
+        if need not in _prof:
+            fail(f"profil wajib hilang: {need}")
+    if "anak" in _prof and _prof["anak"][0] != "SU":
+        fail("profil anak harus berating SU")
 except FileNotFoundError:
     fail("settings/global.md hilang")
-for needle in ("SETTINGS.md", "settings/global.md", "--settings"):
+for needle in ("SETTINGS.md", "settings/global.md", "--settings", "platform"):
     if needle not in wf:
         fail(f"WORKFLOW.md: rujukan '{needle}' hilang")
-if not (ROOT / "templates/SETTINGS.md").is_file():
-    fail("templates/SETTINGS.md hilang")
+for t in ("SETTINGS.md", "PLATFORM.md"):
+    if not (ROOT / "templates" / t).is_file():
+        fail(f"templates/{t} hilang")
 
 if errors:
     print("GAGAL:")

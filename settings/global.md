@@ -2,7 +2,9 @@
 
 Berlaku untuk semua cerita. Override per cerita: `stories/<id>/SETTINGS.md` (opsional; [template](../templates/SETTINGS.md)).
 
-**Urutan:** [batas keras](../AGENTS.md#batas-keras) › batas rating › `SETTINGS.md` cerita › berkas ini. Nilai efektif = nilai terpilih dipangkas ke maks rating. Default di atas batas dipangkas otomatis; override di atas batas ditolak (rating hanya dinaikkan penulis, K1). Muat nilai efektif dengan satu perintah: `python3 scripts/check-story.py stories/<id> --settings`.
+**Urutan:** [batas keras](../AGENTS.md#batas-keras) › batas platform dan rating (yang terendah) › `SETTINGS.md` cerita (`profil` lalu override) › berkas ini. Nilai efektif = nilai terpilih dipangkas ke batas itu. Default di atas batas dipangkas otomatis; override di atas batas ditolak (rating hanya dinaikkan penulis, K1). Muat nilai efektif dengan satu perintah: `python3 scripts/check-story.py stories/<id> --settings`.
+
+Dua kunci khusus di `SETTINGS.md`: `- profil: <nama>` (tabel Profil) dan `- platform: <slug>` ([`platforms/<slug>.md`](../templates/PLATFORM.md), wajib bersumber resmi). Tidak ada profil atau platform yang melonggarkan batas keras.
 
 ## Skema
 
@@ -20,6 +22,7 @@ Pilihan berurutan dari rendah ke tinggi. Kolom Maks: batas SU / 13+ / 17+ / 21+.
 | panjang-kalimat | campuran | pendek, campuran, panjang | - | Ritme; pendek = mendesak |
 | tempo | sedang | cepat, sedang, lambat | - | Laju peristiwa |
 | panjang-bab-kata | 2500 | angka 500-8000 | - | Sasaran kata per bab |
+| tingkat-baca | umum | dini, anak, remaja, umum | - | Kosakata dan kerumitan kalimat; dini = pra-baca |
 
 ### Batin dan suara hati
 
@@ -58,10 +61,24 @@ Pilihan berurutan dari rendah ke tinggi. Kolom Maks: batas SU / 13+ / 17+ / 21+.
 | kekerasan | sedang | tersirat, ringan, sedang, intens, grafis | ringan / sedang / intens / grafis | Detail kekerasan |
 | bahasa-kasar | sedang | bersih, ringan, sedang, kasar, bebas | bersih / ringan / kasar / bebas | Kekasaran bahasa |
 
+## Profil
+
+Paket siap pakai; rating cerita di `PROJECT.md` harus sama dengan rating profil. Override tambahan tetap boleh di bawah batas rating.
+
+| Profil | Rating | Override | Fungsi |
+|---|---|---|---|
+| anak | SU | tingkat-baca=anak; panjang-kalimat=pendek; onomatope=sering; bunyi-aksi=onomatope; tawa=onomatope; kekerasan=tersirat; bahasa-kasar=bersih; deskripsi-tubuh=tersirat | Cerita anak: tanpa seksual dan tema dewasa; bunyi dan kalimat sederhana |
+| remaja | 13+ | tingkat-baca=remaja; kekerasan=sedang; bahasa-kasar=ringan | Remaja awal; tanpa seksual |
+| remaja-akhir | 17+ | tingkat-baca=remaja; adegan-seks=tersirat; vokalisasi=tersirat; kekerasan=intens; bahasa-kasar=kasar | Tema dewasa terbatas; seks tersirat |
+| dewasa | 21+ | - | Dewasa; default skema (seks sensual, belum eksplisit penuh) |
+| dewasa-penuh | 21+ | adegan-seks=eksplisit; deskripsi-tubuh=eksplisit; istilah-anatomi=vulgar; vokalisasi=onomatope; kekerasan=grafis; bahasa-kasar=bebas | NSFW penuh antar tokoh dewasa; hanya batas keras yang berlaku |
+
 ## Penerapan
 
 - **Batin:** pikiran langsung: tanda kutip opsional dan umumnya dibuang, kursif lazim; pikiran tak langsung ditulis sebagai narasi biasa. `dalam`: buang kata penyaring, biarkan tokoh langsung mengalami; pikiran nyata terpecah.
 - **Bunyi:** `onomatope` mengatur jumlah; `bunyi-aksi`, `tawa`, `vokalisasi` mengatur bentuk. Onomatope hanyalah satu teknik di antara deskripsi bunyi (kata kerja, perbandingan). Berlebihan jadi bertele-tele; kuat di momen kunci. Pilih kata yang cocok dengan bunyinya.
+- **Anak:** kata tiruan bunyi lazim dan efektif untuk pembaca anak; kalimat pendek, kosakata sederhana, konflik tanpa detail yang menakutkan.
+- **Platform:** batas kanal hanya dari kebijakan resmi terkini (URL + tanggal akses); verifikasi ulang di T7 karena aturan berubah.
 - **Indra:** satu-dua detail spesifik, termasuk non-visual, lebih menghanyutkan daripada daftar umum.
 - **Intim dan tubuh:** istilah anatomi mengikuti suara tokoh POV dan register narasi, konsisten sepanjang cerita. Detail tubuh melayani emosi dan sensasi tokoh POV, bukan katalog. Adegan intim mengubah hubungan atau tokoh. Persetujuan antar tokoh dewasa wajib (batas keras). Skala "panas" 1–5 di kalangan pembaca romance tidak baku dan pembaca tidak sepakat; karena itu tetapkan nilai di sini dan cantumkan peringatan konten.
 - **T6:** periksa sampel adegan paling intens/keras terhadap nilai efektif.

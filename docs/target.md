@@ -26,6 +26,18 @@ Label internal untuk menyelaraskan isi dengan target. Bukan klasifikasi resmi. N
 
 Seks hanya pernah melibatkan tokoh dewasa, pada rating apa pun. Rating menentukan tingkat eksplisit, bukan siapa yang boleh terlibat.
 
+## Skenario umum
+
+| Kebutuhan | Rating | Atur di `SETTINGS.md` |
+|---|---|---|
+| Cerita anak (tanpa unsur dewasa) | SU | `- profil: anak` |
+| Remaja, batas tertentu | 13+ atau 17+ | `- profil: remaja` / `remaja-akhir` |
+| Dewasa | 21+ | `- profil: dewasa` |
+| NSFW penuh | 21+ | `- profil: dewasa-penuh` |
+| Terbit di platform tertentu | sesuai target | `- platform: <slug>` (batas dari kebijakan resmi) |
+
+"Tanpa batasan" berarti tanpa batas selain batas keras di `AGENTS.md`; batas keras tidak dapat dimatikan oleh profil apa pun.
+
 ## Cerita dewasa (21+)
 
 Cerita dengan banyak adegan dewasa ditargetkan 21+. Sebelum menulis adegan eksplisit pastikan:

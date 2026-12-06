@@ -18,7 +18,13 @@ Berlaku untuk semua bentuk dan genre (novel, novella, cerpen, serial, naskah, dl
 
 ## Pengaturan
 
-Gaya dan tingkat konten diatur lewat [`settings/global.md`](settings/global.md) (berlaku untuk semua cerita) dan `SETTINGS.md` per cerita (opsional, hanya override). Nilai efektif dipangkas ke maks rating. Muat sekali di awal tahap menulis: `python3 scripts/check-story.py stories/<folder> --settings`. Override ditetapkan di T0/T2 dan dicatat di keputusan; override di atas batas rating ditolak.
+Gaya dan tingkat konten diatur lewat [`settings/global.md`](settings/global.md) (semua cerita) dan `SETTINGS.md` per cerita (opsional, hanya override). Tetapkan di T0/T2 dan catat di keputusan:
+
+- `- profil: anak | remaja | remaja-akhir | dewasa | dewasa-penuh` memasang paket sesuai rating (anak = SU tanpa unsur dewasa; dewasa-penuh = NSFW penuh antar tokoh dewasa).
+- `- platform: <slug>` menerapkan batas kanal dari `platforms/<slug>.md`, hanya dari kebijakan resmi bersumber ([template](templates/PLATFORM.md)); verifikasi ulang di T7.
+- Nilai efektif dipangkas ke batas terendah antara rating dan platform; override di atas batas ditolak. Tidak ada profil atau platform yang melonggarkan batas keras.
+
+Muat nilai efektif sekali sebelum menulis: `python3 scripts/check-story.py stories/<folder> --settings`.
 
 ## Titik keputusan (penulis)
 
