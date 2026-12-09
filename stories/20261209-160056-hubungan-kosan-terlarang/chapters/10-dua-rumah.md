@@ -1,48 +1,58 @@
 # Bab 10 — Dua Rumah
 
-- **Tujuan:** Menguatkan hubungan Lastri-Bayu dan menyiapkan adopsi Asih.
+- **Tujuan:** Menguatkan hubungan dewasa Lastri-Bayu dan menegaskan bahwa bukti tidak boleh mengendalikan Asih.
 - **POV/kala:** Lastri, lampau.
 
-Lastri tidak mengundang Bayu ke rumahnya untuk menyebut nama Ikram. Ia mengundang Bayu untuk membuktikan bahwa ia dapat ditahan.
+Lastri mengundang Bayu ke dapur setelah Asih tertidur. Rumah terasa sunyi, tetapi pintu tetap terbuka cukup lebar untuk memungkinkan keduanya mundur dari situasi.
 
-Mereka duduk di dapur setelah Asih tertidur. Lastri berusia dewasa, tetapi rumah terasa kosong. Ia mengeluarkan surat yang belum dibuka dari laci.
+Lastri meletakkan surat yang belum dibuka di meja. Bayu tidak menyentuhnya.
 
-“Ini bukan milikmu,” kata Lastri.
+“Ini surat Lastri, bukan milikmu,” kata Lastri.
 
 “Aku tahu.”
 
-“Tapi kamu satu-satunya orang yang bisa melihat bukti tanpa menjatuhkan Asih.”
+“Tetapi kamu satu-satunya orang yang bisa memastikan bukti tidak digunakan untuk menjatuhkan Asih.”
 
-Lastri menggeser surat ke arah Bayu. Bayu tidak menyentuhnya.
+“Itu tugas Asih dan Ratna juga.”
 
-“Aku tidak akan menjadi kurir rahasia.”
+Lastri mengangguk. “Aku tidak akan memintamu menyembunyikan surat.”
 
-Lastri mengangguk. “Aku juga tidak akan memintamu menyembunyikan surat. Aku ingin kamu memutuskan kapan ia dibuka.”
+Bayu menatapnya. “Bukan aku yang menentukan kapan surat dibuka.”
 
-Bayu menatapnya. “Bukan aku yang menentukan.”
+Lastri tertawa kecil. “Bagus. Jangan ambil kuasa yang bukan milikmu.”
 
-Lastri menutup laci. “Kamu benar.”
+Ia berdiri dan bertanya, “Boleh aku mendekat?”
 
-Ia berdiri lebih dekat, memegang tangan Bayu, lalu membimbingnya ke pinggang. Lastri menarik napas panas ke dada Bayu dan membiarkan lidahnya menyentuh leher. Bayu tetap menaruh tangan di tepi meja, bukan di kepala Lastri.
+“Ya,” kata Bayu.
 
-Lastri memegang kendali atas ritme, tetapi Bayu menentukan batas. Ketika Lastri mencoba memaksakan gerakan yang lebih cepat, Bayu berhenti.
+Lastri mendekat satu langkah. Ia memberi Bayu waktu untuk mundur, lalu bertanya lagi.
 
-“Aku dewasa,” kata Lastri.
+“Boleh aku menyentuh lehermu?”
 
-“Aku juga tahu.”
+Bayu memegang napas. “Boleh sebentar.”
 
-Lastri mendekat lagi. Tubuh mereka bertemu dalam jepitan, napas terengah-engah, lidah dan pelembapan hangat. Lastri menyentuh Bayu dengan tangan yang arahannya jelas. Bayu memberi desah, tetapi ia tidak menjanjikan rahasia.
+Lastri menyentuh leher dengan lidah singkat. Bayu menaruh tangan di tepi meja, bukan di kepala Lastri.
 
-Setelah klimaks, Lastri merapikan pakaian. Ia tidak meminta Bayu memusnahkan surat.
+“Kalau aku terlalu cepat?”
 
-“Adopsi Asih sudah sah setahun sebelum kematian? Belum. Akan terjadi,” kata Lastri pelan.
+“Aku akan bilang.”
 
-“Jangan bicara yang belum terjadi.”
+Lastri mengangkat ritme, tetapi ketika napas Bayu terputus tidak ada kata baru, ia berhenti dan menunggu.
 
-Lastri tersenyum. “Aku tahu kamu ingin semua teratur.”
+“Aku bisa berhenti,” kata Lastri.
 
-“Aku ingin Asih tidak dijadikan alat.”
+Bayu mengangguk. “Aku tahu. Aku juga bisa.”
 
-Lastri mengangguk. “Tidak ada yang boleh dijadikan alat.”
+Mereka melanjutkan dalam ritme yang dapat dihentikan. Lastri memegang kendali atas sentuhannya, tetapi Bayu memiliki hak untuk berhenti tanpa menjelaskan. Tubuh Lastri berdenyut pada napas Bayu, napas mereka terengah-engah, dan lidah serta kelembapan menjaga momentum.
 
-Ia membuka laci dan menyimpan surat. “Asih akan menuntut suara. Bayu, bersiaplah untuk didengar.”
+Ketika Lastri mendekat ke klimaks, Bayu berkata, “Berhenti sebentar.”
+
+Lastri berhenti. Satu napas, dua napas. Bayu menilai keadaan dan memilih melanjutkan.
+
+Setelah klimaks, Lastri merapikan pakaian. Tidak ada janji rahasia yang diminta.
+
+“Asih berhak menerima atau menolak adopsi,” kata Lastri.
+
+“Dia akan menuntut suara.”
+
+Lastri mengangguk. “Bersiaplah untuk mendengar.”

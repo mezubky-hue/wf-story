@@ -1,64 +1,74 @@
 # Bab 09 — Tes di Jemuran
 
-- **Tujuan:** Menjadikan Lastri penguji yang bisa mengonfrontasi Bayu tanpa menciptakan ancaman terhadap Ratna.
+- **Tujuan:** Menjadikan Lastri penguji yang menguji kepastian Bayu tanpa mengancam Ratna atau Asih.
 - **POV/kala:** Bayu, lampau.
 
-Lastri memanggil Bayu ke gudang jemur setelah hujan mereda. Sinar menembus atap seng dan menciptakan garis-garis panas di lantai.
+Lastri memanggil Bayu ke gudang jemur setelah hujan reda. Sinar menembus atap seng dan membuat lantai panas di bawah sepatu.
 
 “Nomor kamar mana yang paling sering dilayani?” tanya Lastri.
 
-Bayu berdiri di pintu. “Saya tidak melayani siapa pun.”
+Bayu berdiri di ambang pintu. “Saya tidak melayani siapa pun.”
 
-Lastri mendekat. Ia dewasa, lebih tua dari Ratna, dan tidak malu berdiri dekat. “Jangan berpura-pura. Ratna sudah mengira kamu tahu.”
+Lastri mendekat sampai jarak yang masih memberi Bayu ruang mundur. “Jangan pura-pura. Kamu tahu Ratna sudah mengira aku tahu.”
 
-“Kamu sudah tahu dari mana?”
+“Apakah kamu akan memberitahunya?”
 
-“Dari lampu. Dari lipstik. Dari jeda saat aku bertanya tentang kamar kosong.”
+“Belum tentu.”
 
-Ia menaruh telapak pada lengan Bayu. Bayu tidak mundur dan tidak melangkah maju. “Apakah kamu menyentuh Ratna dengan izin?”
+Bayu menahan napas. Lastri lebih tua, dewasa, dan tidak tampak ragu berdiri dekat. Ia tidak mengubah tatapan menjadi perlindungan atau ancaman.
 
-“Ya.”
-
-“Apakah dia menyentuh kamu?”
+“Apakah kamu menyentuh Ratna dengan persetujuan?” tanya Lastri.
 
 “Ya.”
 
-Lastri melihatnya dari dekat. “Apakah Ratna tahu aku pernah menyentuhmu?”
+“Apakah Ratna menyentuhmu?”
+
+“Ya.”
+
+“Apakah Ratna tahu hubunganmu denganku?”
 
 “Belum.”
 
-Lastri tersenyum tipis. “Kamu tidak bohong.”
+Lastri tersenyum tipis. “Kamu tidak bohong. Itu sudah sesuatu.”
 
-Bayu menatap mata Lastri. “Saya tidak akan memberi bukti atas rahasia orang lain. Saya tidak akan menyimpan rahasia untuk dijadikan senjata.”
+Bayu menatap mata Lastri. “Saya tidak akan menyerahkan bukti rahasia kepada siapa pun. Saya tidak akan menyimpannya sebagai senjata.”
 
-Lastri menanggapi dengan sentuhan ringan di bahu. “Kamu belum tahu apa yang disembunyikan orang lain.”
-
-Bayu menahan napas. “Kamu menyebutkan Ratna. Sekarang kamu menyebutkan orang lain.”
-
-Lastri membuka pintu gudang. Di belakang rumah, suara Rara memanggil Raka. Lastri menunggu mereka pergi.
-
-“Ada dua rumah yang membutuhkanmu diam,” kata Lastri. “Satu rumah adalah Ratna. Satu lagi adalah Asih.”
-
-“Asih?”
-
-Lastri melihat jam tangan yang tidak dikenakan oleh siapa pun di lengan Bayu. “Nanti kamu akan mengerti.”
-
-Ia memegang tangan Bayu dan meletakkannya di pinggang Lastri. Bayu tidak menggerakkan. Lastri menuntun tangannya ke atas payudaranya.
-
-“Aku wanita dewasa,” kata Lastri. “Aku tidak akan meminta apa pun yang tidak kamu bisa tolak.”
-
-Bayu menarik napas. “Aku boleh berhenti.”
+Lastri mengangkat telapak tangan. “Boleh aku pegang lenganmu?”
 
 “Ya.”
 
-Lastri menurunkan tangan Bayu ke payudaranya dan membiarkan rimanya menunggu arahan. Tatap mata Lastri, napas panas di leher Bayu, lidah yang menyentuh sebentar, semua dilakukan sebagai hubungan dewasa yang ditentukan Lastri.
+Sentuhan itu singkat. Lastri lalu memberi pilihan lain.
 
-Bayu menaruh tangan di tepi pintu, bukan di tubuh Lastri. Lastri tidak memintanya menjadi pasif, tetapi ia tidak lagi memegang kendali atas Bayu.
+“Boleh aku memegang pinggangmu?”
 
-Setelah itu Lastri mengambil langkah mundur.
+Bayu menimbang tatapan Lastri. “Sebentar.”
 
-“Ratna tidak boleh tahu sekarang,” katanya.
+Lastri mengangguk. Telapak Lastri berhenti di pinggang Bayu selama beberapa detik, tidak mengunci gerakan. Bayu dapat mundur tanpa pertanyaan.
 
-Bayu menjawab, “Aku tidak akan menyembunyikan bukti yang bisa menjatuhkan Asih.”
+“Kamu boleh berhenti?” tanya Lastri.
 
-Lastri menutup pintu gudang.
+“Ya.”
+
+“Kalau aku berhenti?”
+
+“Aku berhenti juga.”
+
+Lastri melepaskan tangan. “Baik. Kita memahami batas.”
+
+Ia membuka pintu gudang. Di luar, Rara memanggil Raka dari lorong. Lastri menunggu sampai suara mereka menjauh.
+
+“Ada satu rahasia yang menyangkut Ratna,” kata Lastri. “Ada satu rahasia yang menyangkut Asih.”
+
+“Asih adalah orang dewasa yang berhak berbicara atas dirinya.”
+
+Lastri mengangguk. “Itulah yang harus kamu ingat.”
+
+Bayu tidak menyentuh Lastri lagi. Percakapan itu menjadi tes moral, bukan taruhannya. Lastri melihat bahwa Bayu menolak memakai kecurigaan sebagai kuasa.
+
+“Kamu tidak boleh menyembunyikan bukti yang dapat melindungi Asih,” kata Bayu.
+
+“Aku tidak akan menyembunyikan semuanya,” jawab Lastri.
+
+“Jangan gunakan Asih sebagai pembenaran.”
+
+Lastri menutup pintu gudang. “Aku mengerti.”

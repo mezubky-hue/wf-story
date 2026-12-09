@@ -1,7 +1,7 @@
 # PROJECT - Hubungan Kosan yang Terlarang
 
 - **ID:** 20261209-160056-hubungan-kosan-terlarang
-- **Tahap:** T6 · **Status:** perlu revisi
+- **Tahap:** T5 · **Status:** berjalan
 - **Mode:** checkpoint
 - **Bahasa:** Indonesia · **Format/panjang:** Novel penuh, perkiraan 24 bab
 

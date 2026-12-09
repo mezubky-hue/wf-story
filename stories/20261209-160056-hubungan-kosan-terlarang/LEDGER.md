@@ -30,10 +30,6 @@ Sumber kontinuitas untuk tahap lanjut.
 | 22 | Ratna menyerahkan salinan bukti kepada pengacara dan melindungi rumah kos. | Status Asih sebagai anak angkat tetap aman. | Kehadiran Ratna-Bayu dan pilihan malam. |
 | 23 | Ratna mengakui hasratnya tanpa menjadikannya status atau janji. | Bayu menyatakan batas dan Asih menyatakan pilihannya. | Resolusi rumah. |
 | 24 | Rumah kos tetap berdiri dengan fakta terbuka dan bukti terkunci. | Ratna hidup dengan grief dan hasrat; Bayu saksi; Asih menentukan rumahnya. | Revisi struktural dan copyedit. |
-| 21 | Bayu menyerahkan amplop terbuka kepada Ratna dan Asih. | Bayu berhenti sebagai pemegang rahasia. | Ratna mengamankan dokumen. |
-| 22 | Ratna menyerahkan salinan bukti kepada pengacara dan melindungi rumah kos. | Status Asih sebagai anak angkat tetap aman. | Kehadiran Ratna-Bayu dan pilihan malam. |
-| 23 | Ratna mengakui hasratnya tanpa menjadikannya status atau janji. | Bayu menyatakan batas dan Asih menyatakan pilihannya. | Resolusi rumah. |
-| 24 | Rumah kos tetap berdiri dengan fakta terbuka dan bukti terkunci. | Ratna hidup dengan grief dan hasrat; Bayu saksi; Asih menentukan rumahnya. | Draft lengkap, revisi struktural. |
 
 ## Keadaan tokoh saat ini
 
@@ -52,7 +48,7 @@ Sumber kontinuitas untuk tahap lanjut.
 | L-02 | Tinggi | OUTLINE | Pilihan akhir hubungan Ratna-Bayu belum diputuskan | Ending dapat kontradiktif | Konfirmasi pada K2 atau tandai usulan | Terbuka |
 | L-03 | Tinggi | BIBLE/OUTLINE | Detail adopsi dan dokumen belum diverifikasi | Kredibilitas bab hukum dapat salah | Riset primer pada tahap revisi | Terbuka |
 | L-04 | Kritis | Naskah | Draf 24 bab berjumlah sekitar 7.867 kata, jauh di bawah janji novel penuh dan sasaran outline 67.200 kata perkiraan | Kontrak pembaca/format dapat gagal meski plot lengkap | Ekspansi adegan, deskripsi, konsekuensi, dan transisi sampai panjang yang disepakati | Terbuka |
-| L-05 | Tinggi | Bab 9-12 | Hubungan Lastri/Asih/Bayu perlu pemeriksaan konsistensi persetujuan dan ritme | Persetujuan atau kuasa dapat terasa kabur | Revisi adegan lokal dan cek usia setiap pelaku | Terbuka |
+| L-05 | Tinggi | Bab 9-12 | Hubungan Lastri/Asih/Bayu perlu pemeriksaan konsistensi persetujuan dan ritme | Persetujuan atau kuasa dapat terasa kabur | Revisi adegan lokal dan cek usia setiap pelaku | Selesai — revisi 2026-12-09 |
 | L-06 | Tinggi | Bab 13, 19, 22 | Klaim adopsi dan dokumen belum didukung sumber resmi | Kredibilitas bab hukum berisiko | Hindari detail faktual atau lakukan riset primer tersumber | Terbuka |
 
 ## Sumber riset

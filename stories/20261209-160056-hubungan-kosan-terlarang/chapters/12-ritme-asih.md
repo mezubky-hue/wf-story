@@ -1,9 +1,9 @@
 # Bab 12 — Ritme Asih
 
-- **Tujuan:** Memulai hubungan dewasa Asih-Bayu melalui percakapan dan ritme yang bisa berhenti.
+- **Tujuan:** Memulai hubungan dewasa Asih-Bayu melalui percakapan, persetujuan berulang, dan ritme yang bisa dihentikan.
 - **POV/kala:** Asih, lampau.
 
-Asih berusia sembilan belas tahun, dewasa menurut hukum dan pilihannya sendiri. Ia duduk di ranjang Bayu, bukan karena percaya Lastri, tetapi karena ingin Bayu mengatakan seluruh kebenaran.
+Asih berusia sembilan belas tahun. Ia duduk di ranjang Bayu sebagai perempuan dewasa yang datang atas pilihannya sendiri, bukan atas nama Lastri atau Ratna.
 
 “Aku tidak akan melakukan apa pun atas nama Lastri,” kata Bayu.
 
@@ -11,9 +11,7 @@ Asih berusia sembilan belas tahun, dewasa menurut hukum dan pilihannya sendiri. 
 
 Mereka tertawa kecil. Ketegangan tidak hilang, tetapi berubah menjadi ruang untuk bertanya.
 
-Asih mendekatkan bibir ke leher Bayu. Bayu menaruh tangan di tepi ranjang.
-
-“Ini boleh?”
+Asih mendekatkan bibir ke leher Bayu. “Boleh?”
 
 “Ya.”
 
@@ -21,38 +19,48 @@ Asih mendekatkan bibir ke leher Bayu. Bayu menaruh tangan di tepi ranjang.
 
 “Aku berhenti.”
 
-Asih memegang arah. Ia menjilati ujung penis Bayu pelan, lidah berputar mengikuti napas. Bayu menahan napas dan menunggu tatapan Asih.
+“Kalau aku minta lebih cepat?”
 
-Asih mengangkat kepala. “Ada yang salah?”
+“Aku akan meminta izin sebelum mengikuti.”
+
+Asih memegang ritme. Ia menjilati ujung penis Bayu pelan. Lidahnya berputar mengikuti napas Bayu, lalu mundur untuk memastikan tatapannya masih jelas.
+
+“Ada yang salah?”
 
 “Tidak.”
 
-“Jangan pura-pura.”
+“Jangan pura-pura. Aku akan berhenti bila kamu ragu.”
 
 Bayu tersenyum. “Aku suka cara kamu.”
 
-Asih menerima batang Bayu lebih dalam ke mulut, lalu mundur untuk mengontrol ritme. Lidah dan air liurnya menjaga permukaan licin. Bayu berdenyut di mulut Asih, napasnya terputus.
+Asih menerima batang Bayu lebih dalam ke mulut, lalu mundur agar ritme tetap miliknya. Lidah dan air liurnya menjaga permukaan licin. Bayu menaruh tangan di tepi ranjang, bukan di kepala Asih.
 
-Asih menekan telapak Bayu pada kasur, menegaskan bahwa ia tidak ingin kepala ditahan. Ia menyatukan ritme hisapan dengan gerak lidah dan tatapan.
+“Boleh aku sentuh pinggir tanganmu?” tanya Asih.
+
+“Boleh.”
+
+Ia menyatukan sentuhan tangan dengan ritme mulut. Bayu berdenyut di mulut Asih, napasnya terputus. Asih tidak mempercepat gerak hanya karena Bayu mendesah.
 
 Bayu mendekati klimaks. “Aku hampir.”
 
-Asih berhenti dan menunggu napas turun.
+Asih berhenti, menunggu napas turun.
 
-“Jangan menahan aku,” kata Bayu.
+“Aku tidak boleh menahan kamu?” tanya Bayu.
 
-“Aku tidak menahan. Aku menyesuaikan.”
+“Tidak. Aku boleh menahan ritme jika perlu. Kamu boleh berhenti.”
 
-Ia melanjutkan dengan ritme yang ia kendalikan. Bayu tidak menyentuh kepalanya. Semburan hangat diterima pada kain yang Asih pegang sebagai batas.
+Ia melanjutkan hanya setelah tatapan dan napas keduanya tenang. Semburan hangat diterima pada kain yang Asih pegang sebagai batas.
 
-Asih berdiri dan mencuci tangan. Bayu menunggu di tepi ranjang.
+Asih berdiri dan mencuci tangan. Bayu menunggu di tepi ranjang, memberikan waktu.
 
-“Sekarang aku tahu kamu bisa menghentikan Lastri,” kata Asih.
+“Sekarang aku tahu kamu bisa mendengar Lastri,” kata Asih.
 
-“Aku tidak pernah mengendalikan Lastri.”
+“Aku tidak mengendalikan Lastri.”
 
 “Aku tidak bicara tentang Lastri.”
 
-Ia duduk kembali. “Aku bicara tentang dirimu.”
+Ia duduk kembali. “Aku bicara tentang dirimu. Apakah kamu mendengar ketika seseorang dewasa bilang berhenti?”
 
-Bayu mengangguk. Asih menilai hubungan mereka sebagai hubungan yang transparan, tetapi tidak menjanjikan status. Ia memilih untuk tahu, bukan untuk dijadikan rahasia.
+Bayu mengangguk. “Ya.”
+
+Asih menilai hubungan mereka sebagai hubungan yang transparan, tetapi tidak menjanjikan status atau akses atas masa depannya. Ia memilih untuk tahu, bukan dijadikan rahasia.
