@@ -49,7 +49,7 @@ Mereka berdiri tiga langkah dari satu sama lain. Ratna melihat pipi Bayu yang te
 
 “Aku tidak akan menjadikannya rahasia semata.”
 
-Ratna mendekat. Mereka bertemu dengan ciuman yang singkat. Ratna membuka mata sejenal, mencari kepastian. Bayu mundur dua sentimeter.
+Ratna mendekat. Mereka bertemu dalam ciuman singkat. Ratna membuka mata sejenak, mencari kepastian. Bayu mundur dua sentimeter.
 
 “Lanjut?” tanya Bayu.
 

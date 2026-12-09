@@ -3,9 +3,9 @@
 - **Tujuan:** Memperkenalkan ketertarikan Ratna-Bayu sebagai rangkaian pilihan, bukan insiden.
 - **POV/kala:** Bayu, lampau.
 
-Bayu tahu kamar nomor tujuh bukan kamar istimewa. Cat temboknya lebih lembap daripada kamar belakang, pintu engselnya berbunyi ketika hujan, dan air panas hanya datang bila dia menunggu sepuluh menit. Ia tetap menyukainya karena ratna.
+Bayu tahu kamar nomor tujuh bukan kamar istimewa. Cat temboknya lebih lembap daripada kamar belakang, pintu engselnya berbunyi ketika hujan, dan air panas hanya datang setelah ia menunggu sepuluh menit. Ia tetap menyukainya karena suasana kamar membuatnya lebih sering melihat Ratna.
 
-Ia menyukainya juga karena Bu Ratna, pemilik kos yang selalu ingat siapa yang pulang larut dan siapa yang belum membayar tiga hari. Setelah Ikram tertunda Lebaran, tugas menyuruh orang menutup pintu dapur jatuh kepada Ratna. Ia mengerjakannya sendirian, mengenakan daster yang berwarna hijau kusam, rambut disanggul rendah, ekspresi yang mampu menampung semua keluhan penyewa tanpa pernah mengeluh kepada siapa pun.
+Ia menyukainya juga karena Bu Ratna, pemilik kos yang selalu ingat siapa yang pulang larut dan siapa yang belum membayar tiga hari. Setelah Ikram tertunda Lebaran, pekerjaan mengingatkan penyewa dan menutup pintu dapur jatuh kepada Ratna. Ia melakukannya sendirian, mengenakan daster hijau kusam, rambut disanggul rendah, dengan ekspresi yang mampu menampung keluhan penyewa tanpa pernah mengeluh kepada siapa pun.
 
 Malam pertama Bayu melihatnya tidak lagi sebagai Bu Ratna, ia sedang membuka pintu belakang. Ratna tidak melihatnya di garasi. Namun, sebelum menutup pintu, Ratna mengangkat kepala dan tatap mereka bertemu. Dua detik terlalu lama untuk dua orang yang sehari-hari hanya bicara soal kunci, air, dan tanggal kiriman.
 
@@ -25,7 +25,7 @@ Bayu mengangguk. “Saya tidak makan malam di luar.”
 
 “Tidak. Tempat saya jauh. Jadi, ya.”
 
-Di belakang Ratna, lampu dapur membuat dasternya tampak tipis. Bayu melihat hanya garis bayangan, cukup untuk mengingat bahwa Ratna bukan sekadar ibu, pemilik kos, atau janda yang suaminya lembur. Ia menolak menatap lebih lama karena tahu takut. Namun setelah ratna menutup pintu, bayangannya tetap berada di balik kaca seperti pertanyaan.
+Di belakang Ratna, lampu dapur membuat dasternya tampak tipis. Bayu melihat hanya garis bayangan, cukup untuk mengingat bahwa Ratna bukan sekadar ibu, pemilik kos, atau janda yang suaminya lembur. Ia menolak menatap lebih lama karena merasa takut melampaui batas. Namun setelah Ratna menutup pintu, bayangannya tetap berada di balik kaca seperti pertanyaan.
 
 Hari berikutnya ada Rara dan Raka yang pulang dari sekolah. Rara bertanya kapan ayah datang. Raka mengeluh panas.
 

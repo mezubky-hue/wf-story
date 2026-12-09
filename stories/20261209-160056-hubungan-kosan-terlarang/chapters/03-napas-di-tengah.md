@@ -49,7 +49,7 @@ Ratna memejamkan mata. Kata itu terasa terlalu besar. Ia membuka mata dan meliha
 
 Ia membersihkan lipstik, menatap rambut yang terurai, dan merasakan bau tubuh Bayu yang masih tercium di leher. Saat kembali, ia tidak memakai lipstik merah. Hanya kain, napas, dan celana ketat lama yang lebih tampak sebagai keputusan daripada pakaian.
 
-Bayu duduk di tepi ranjang. Ratna berdiri di hadapannya, menaikkan rok? Tidak ada rok. Celana ketat lama ditarik turun perlahan.
+Bayu duduk di tepi ranjang. Ratna berdiri di hadapannya dan menarik celana ketat lama turun perlahan.
 
 Tubuh Ratna dibuka bukan untuk dipamerkan kepada bayangan, melainkan untuk ditegaskan sebagai milik Ratna. Ia menuntun tangan Bayu ke pahanya, lalu ke lekuk bawah payudara.
 

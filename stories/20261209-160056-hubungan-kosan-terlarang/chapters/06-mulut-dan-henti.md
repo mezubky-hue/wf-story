@@ -45,7 +45,7 @@ Setiap kali Bayu mendekati klimaks, Ratna memperlambat. Denyut tubuh terasa pada
 
 Ratna mundur. Bayu menutup mata. Ketika napasnya turun, Ratna melanjutkan.
 
-Kali kedua sama. Kali ketiga, ia membiarkan Bayu melakukan sendiri, menggenggam pangkal dengan tangan tanpa memegang kepala.
+Ratna mengulangi ritme yang sama sekali. Kali berikutnya, ia membiarkan Bayu mengikuti gerakan sampai ia sendiri menyentuh pangkal dengan tangan, tanpa memegang kepala Bayu.
 
 Climaks Bayu jatuh ke kain yang Ratna pegang. Ratna tidak menelan, tidak melakukan kontak yang tidak disepakati. Ia hanya memandang Bayu sampai napasnya turun.
 

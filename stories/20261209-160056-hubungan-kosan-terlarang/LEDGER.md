@@ -50,6 +50,7 @@ Sumber kontinuitas untuk tahap lanjut.
 | L-04 | Kritis | Naskah | Draf 24 bab berjumlah sekitar 7.867 kata, jauh di bawah janji novel penuh dan sasaran outline 67.200 kata perkiraan | Kontrak pembaca/format dapat gagal meski plot lengkap | Ekspansi adegan, deskripsi, konsekuensi, dan transisi sampai panjang yang disepakati | Terbuka |
 | L-05 | Tinggi | Bab 9-12 | Hubungan Lastri/Asih/Bayu perlu pemeriksaan konsistensi persetujuan dan ritme | Persetujuan atau kuasa dapat terasa kabur | Revisi adegan lokal dan cek usia setiap pelaku | Selesai — revisi 2026-12-09 |
 | L-06 | Tinggi | Bab 13, 19, 22 | Klaim adopsi dan dokumen belum didukung sumber resmi | Kredibilitas bab hukum berisiko | Hindari detail faktual atau lakukan riset primer tersumber | Terbuka |
+| L-07 | Sedang | Seluruh bab | Polesan narasi masih perlu konsistensi kapitalisasi, ejaan, ritme, dan transisi | Membaca terasa kasar atau logisnya tidak mulus | Perbaikan lokal lalu pemeriksaan ulang | Selesai — review 2026-12-09 |
 
 ## Sumber riset
 

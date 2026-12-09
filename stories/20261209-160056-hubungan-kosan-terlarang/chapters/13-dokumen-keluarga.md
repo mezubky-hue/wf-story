@@ -9,7 +9,7 @@ Lastri menyerahkan berkas dengan tangan yang tidak gemetar. Ratna membaca nama A
 
 “Dia akan menjadi kesaksian atas dirinya sendiri.”
 
-Ratna menandatangani setelah Asih menyetujui. Ikram hadir sebagai ayah rumah tangga, tetapi ia tidak bertanya kepada Asih mengapa Lastri mencantumkan satu nama yang tidak biasanya disebut.
+Ratna menandatangani setelah Asih menyetujui. Ikram hadir pada pertemuan keluarga, tetapi ia tidak bertanya kepada Asih mengapa Lastri mencantumkan satu nama yang tidak biasanya disebut.
 
 Setahun kemudian dokumen dinyatakan sah. Ratna memindahkan barang Asih ke kamar depan. Asih memilih kain sendiri, menjaga meja, dan menolak dipanggil anak kecil.
 

@@ -11,7 +11,7 @@ Ia memanggil Ratna untuk membahas air taman. Ratna datang dengan rambut terurai 
 
 “Kadang-kadang.”
 
-“Dia berkerja larut?”
+“Dia bekerja larut?”
 
 “Kadang.”
 
@@ -27,7 +27,7 @@ Ratna mengangkat dagu. “Lampu itu sudah berkedip sebelum Lebaran.”
 
 “Tetapi Ratna tidak pernah memanggil nama penyewa pada saat lampu berkedip.”
 
-Lastri melihat tangan Ratna, lalu bibir yang mencoba tidak menguning. Ia tahu apa yang ia lakukan. Tuduhan langsung akan membuat Ratna menutup pintu. Kecurigaan halus akan membuat Ratna merasa diawasi dan berkata terlalu banyak.
+Lastri melihat tangan Ratna, lalu wajah yang berusaha tetap tenang. Ia tahu apa yang ia lakukan. Tuduhan langsung akan membuat Ratna menutup pintu. Kecurigaan halus akan membuat Ratna merasa diawasi dan berkata terlalu banyak.
 
 “Aku tidak ingin mengganggu,” kata Lastri. “Aku punya satu anak. Kadang aku tahu lebih banyak daripada yang perlu diketahui.”
 

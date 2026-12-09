@@ -7,7 +7,7 @@ Lastri tidak meninggal sebagai penjahat. Ia meninggal setelah sadar bahwa rahasi
 
 Ia memanggil Bayu ke dapur. Tangan Lastri lebih dingin daripada biasanya. Surat sudah disimpan di bawah kain meja.
 
-“Jangan berikan Asih kepadaku,” katanya.
+“Jangan menjadikan Asih milikku,” katanya.
 
 “Asih bukan milik siapa pun.”
 

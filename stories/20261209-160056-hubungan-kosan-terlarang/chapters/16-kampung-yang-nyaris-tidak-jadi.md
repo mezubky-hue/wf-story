@@ -5,7 +5,7 @@
 
 Rara hampir membatalkan kunjungan kampung karena jadwal ayah tetap tidak jelas. Raka jatuh sakit pada malam yang seharusnya kos kosong.
 
-Ratna menutup telepon Lastri yang menawarkan bantuan. Ia tidak mau Lastri lebih banyak mengurus rumah daripada dirinya. Bayu menawarkan obat panas, tetapi Ratna memintanya menunggu di lorong.
+Ratna menutup telepon Lastri yang menawarkan bantuan. Ia tidak ingin Lastri mengurus rumah melebihi kebutuhan yang ia kendalikan sendiri. Bayu menawarkan obat demam sesuai petunjuk, tetapi Ratna memintanya menunggu di lorong.
 
 “Tidak perlu masuk,” kata Ratna.
 

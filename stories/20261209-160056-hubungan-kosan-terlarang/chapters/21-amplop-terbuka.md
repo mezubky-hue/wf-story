@@ -15,9 +15,9 @@ Asih melihat foto. “Aku tidak akan menyetujui penyebaran.”
 
 Bayu mengangguk. “Aku tidak akan menyebarkannya.”
 
-“Kamu tidak menjanjikan tidak menyesal?”
+“Apakah kamu menjanjikan tidak akan menyesal?”
 
-“Aku tidak menjanjikan yang tidak bisa aku jaga.”
+“Aku tidak akan menjanjikan sesuatu yang tidak bisa aku jaga.”
 
 Ratna menyatukan dokumen. “Aku akan menyerahkan salinan kepada pengacara.”
 

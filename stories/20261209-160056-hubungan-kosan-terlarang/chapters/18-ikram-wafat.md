@@ -3,7 +3,7 @@
 - **Tujuan:** Menutup masa lalu Ratna dan memulai pengungkapan bukti.
 - **POV/kala:** Ratna, lampau.
 
-Tiga bulan setelah Lastri wafat, Ikram tidak pulang.
+Tiga bulan setelah Lastri wafat, Ikram tidak pulang ke rumah Ratna.
 
 Ratna menerima telepon tanpa suara di kejauhan. Ia mendengar kata-kata bahwa suaminya meninggal, tetapi tubuhnya menunggu bukti yang lebih konkret. Rara menangis di kamar. Raka bertanya apa yang terjadi pada ayah.
 

@@ -3,7 +3,7 @@
 - **Tujuan:** Menjadi klimaks moral dan emosional sebelum resolusi.
 - **POV/kala:** Ratna, lampau.
 
-Kos kembali sepi. Rara dan Raka tidur di kampung. Asih sedang duduk di ruang depan. Bayu menutup pintu kamar nomor tujuh tetapi tidak menguncinya.
+Kos sepi dari Rara dan Raka yang tidur di kampung. Asih duduk di ruang depan. Bayu menutup pintu kamar nomor tujuh tetapi tidak menguncinya.
 
 Ratna bertanya kepada dirinya sendiri apakah tubuh yang hidup kembali bisa berbohong. Ia menemukan jawaban di cermin: tubuhnya tidak menghapus cinta.
 

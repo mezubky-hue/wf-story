@@ -21,9 +21,9 @@ Asih membuka folder. Ia menulis fakta yang harus dicatat: Lastri dan Ikram memil
 
 “Jika pengacara meminta bukti,” kata Ratna, “kita menyerahkan salinan.”
 
-“Tidak ada yang diambil.”
+“Tidak ada bukti yang diambil tanpa izin.”
 
-“Tidak ada.”
+“Tidak ada yang disembunyikan.”
 
 Asih menandatangani satu halaman. Ia tidak menutup kemungkinan hidup mandiri. Ia hanya menutup hak orang lain untuk menjadikannya alat.
 
