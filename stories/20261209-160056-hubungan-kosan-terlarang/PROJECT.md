@@ -1,7 +1,7 @@
 # PROJECT - Hubungan Kosan yang Terlarang
 
 - **ID:** 20261209-160056-hubungan-kosan-terlarang
-- **Tahap:** T3 · **Status:** menunggu keputusan penulis
+- **Tahap:** T6 · **Status:** perlu revisi
 - **Mode:** checkpoint
 - **Bahasa:** Indonesia · **Format/panjang:** Novel penuh, perkiraan 24 bab
 
@@ -26,7 +26,8 @@ Sumber lengkap: https://github.com/mezubky-hue/wf-premis/tree/main/premises/2026
 | ID | Keputusan | Oleh (Penulis / AI-auto) | Tanggal |
 |---|---|---|---|
 | K1 | I04 — Empat Ruang, Empat Rahasia dipilih | Penulis menetapkan AI menentukan pilihan | 2026-12-09 |
-| K2 | Bible dan outline menunggu persetujuan | Penulis / AI menyusun usulan | 2026-12-09 |
+| K2 | Bible dan outline disetujui untuk drafting eksploratif | Penulis melalui arahan lanjut | 2026-12-09 |
+| K3 | Draft menunggu revisi; naskah belum disetujui untuk naskah akhir | Belum ada | TBD |
 
 ## Isu terbuka
 
