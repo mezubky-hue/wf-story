@@ -3,7 +3,7 @@
 - **ID:** 20261226-082606-meteran-rumah-kosong
 - **Tahap:** T4 · **Status:** berjalan
 - **Mode:** auto
-- **Bahasa:** Indonesia · **Format/panjang:** novela padat, 10 bab, sekitar 22.000 kata
+- **Bahasa:** Indonesia · **Format/panjang:** novela padat, 10 bab, sekitar 12.000 kata
 
 ## Premis asli (verbatim)
 

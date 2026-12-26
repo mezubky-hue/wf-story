@@ -5,4 +5,4 @@
 - tempo: lambat
 - kedalaman-batin: dalam
 - kala: kini
-- panjang-bab-kata: 2200
+- panjang-bab-kata: 1200
