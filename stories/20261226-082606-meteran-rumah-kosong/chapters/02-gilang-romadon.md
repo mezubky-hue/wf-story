@@ -44,7 +44,7 @@ Itu bukan keberanian. Itu takut pada orang lain. Tetapi Pak Harun menatapnya sea
 
 Warung Yu Tini berdiri di simpang tempat jalan setapak bertemu jalan aspal, dan tidak ada yang bisa naik ke rumah hijau tanpa terlihat dari sana. Wening membeli plester dan duduk dengan alasan memasangnya.
 
-Yu Tini ternyata perempuan berdaun pisang kemarin.
+Yu Tini ternyata perempuan pembawa daun pisang kemarin.
 
 "Darsi itu pamit subuh-subuh," katanya, sambil mengiris tempe tanpa melihat pisaunya. "Tidak pamit sebetulnya. Tahu-tahu sudah berangkat. Lewat calo, orang Jawa Timur. Kalau resmi kan lama."
 
@@ -168,7 +168,7 @@ Ponsel di tangan Lanang bergetar. Mereka berdua menunduk. Nomor itu tersimpan de
 
 Lanang membukanya, dan wajahnya terang sebentar sebelum berkerut. Ia membaca tanpa suara. Lalu ia memiringkan layar.
 
-*Nang, bilang sama petugas air yang baru itu. Rumah Ibu jangan diutak atik.*
+*Gilang, bilang sama petugas air yang baru itu. Rumah Ibu jangan diutak atik.*
 
 Wening melihat jam di sudut layar. Lalu ia menoleh: jalan setapak, atap warung, dinding musala, jendela-jendela. Belum sehari ia bertanya. Pak Harun tahu. Yu Tini tahu, dan siapa pun yang membeli sesuatu dari Yu Tini sejak pagi. Tarno tahu, dan orang di ujung teleponnya.
 

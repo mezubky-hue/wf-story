@@ -34,7 +34,7 @@
 | Harun membunuh Darsi: 22.00 bidan melihatnya menunggu; Harun mendorongnya ke ceruk penguras, mengecornya dengan stok gudang | Harun | Bab 9-10 | Kanon |
 | Marni menemukan karbon aduan di saku Harun, menyimpannya di rumah Darsi, membuka keran tiap malam | Marni | Bab 4 (sosok), 9 (alasan) | Kanon |
 | Pesan "Gilang Romadon" menyalin salah eja di draf surat Harun | Harun | Bab 2 (tanam), 8 | Kanon |
-| Kartu rumah katup berparaf HR 22.30; Harun mengaku di katup bawah sejak 22.00; Mbah Karso mencatat katup bawah tak dibuka | Harun | Bab 3 (tanam), 9 | Kanon |
+| Kartu rumah katup berparaf H (samar, dipastikan bab 9) 22.30; Harun mengaku di katup bawah sejak 22.00; Mbah Karso mencatat katup bawah tak dibuka | Harun | Bab 3 (tanam), 9 | Kanon |
 | Bon semen dua hari kemudian; slip kiriman di hari rapat bulanan | Harun | Bab 7 | Kanon |
 | Tarno menikah lagi; di pos ronda 21.45 sampai subuh | Tarno | Bab 3, 7 | Kanon |
 | Wiryo meminjamkan kunci bak; ia di hajatan kecamatan lain | Wiryo | Bab 7 | Kanon |

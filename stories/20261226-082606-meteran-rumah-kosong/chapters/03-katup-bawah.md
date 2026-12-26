@@ -22,7 +22,7 @@ Wening membalik-balik halaman dengan sopan, mencari cara pamit. Garis bawah sobe
 
 "Mbah ingat kapan Darsi berangkat?"
 
-"Darsi?" Mbah Karso tidak bertanya mengapa. Ia mengambil buku itu, menjilat jempol. "Saya ribut di kantor tanggal tiga belas. Paginya orang-orang sudah bilang Darsi berangkat subuh. Lha, ini."
+"Darsi?" Mbah Karso tidak bertanya mengapa. Ia mengambil buku itu, menjilat jempol. "Saya ribut di kantor tanggal tiga belas. Pagi itu orang-orang sudah bilang Darsi berangkat subuh. Lha, ini."
 
 *12 September. Malam. KATUP BAWAH TIDAK DIBUKA. Ditunggu sampai subuh. KERING.*
 
@@ -74,41 +74,41 @@ Ia menunjukkan roda yang merah dan roda yang hijau. Merah ke bawah, ke sawah. Hi
 
 "Dia yang ketemu saya."
 
-"Anak itu kuat. Enam tahun percaya ibunya pulang." Pak Harun diam sebentar. Suaranya turun, lembut. "Jangan diberi pikiran lain, Nduk. Orang boleh penasaran. Yang menanggung akibatnya bukan yang penasaran."
+"Anak itu kuat. Enam tahun percaya ibunya pulang." Pak Harun diam sebentar. Suaranya turun, lembut. "Jangan diberi pikiran lain, Nduk. Kasihan dia kalau berharap yang tidak-tidak."
 
 "Bapak kenal Mbak Darsi?"
 
 "Semua orang saya kenal. Malam sebelum ia berangkat itu saya malah jaga air. Di katup bawah dari jam sepuluh sampai subuh. Tidak lihat apa-apa, tidak dengar apa-apa." Ia menggeleng, menyesal. "Kalau saya tahu ia mau nekat lewat calo, saya cegah."
 
-Wening memotret meter induk. Tangannya tenang. Ia bangga pada ketenangan itu sampai sepertiga detik kemudian, ketika ia sadar mengapa dadanya terasa seperti diketuk.
+Wening memotret meter induk. Tangannya tenang. Ia bangga pada ketenangan itu sampai sekejap kemudian, ketika ia sadar mengapa dadanya terasa seperti diketuk.
 
 Ia tidak bertanya soal malam itu. Ia bertanya apakah Pak Harun *kenal* Darsi.
 
-"Bapak ingat sekali tanggalnya," katanya, sebelum bisa menahan diri.
+"Bapak ingat sekali malamnya," katanya, sebelum bisa menahan diri.
 
 Pak Harun tersenyum. "Orang air ingat giliran."
 
-Ia keluar lebih dulu untuk menerima telepon. Di balik pintu, tergantung pada paku, ada setumpuk kartu karton diikat karet, menguning, berbau oli. *KARTU PERIKSA RUMAH KATUP.* Tanggal, jam, paraf. Tumpukan yang tidak pernah dibuang karena tidak pernah dibaca.
+Ia keluar lebih dulu untuk menerima telepon. Di balik pintu, tergantung pada paku, ada setumpuk kartu karton diikat karet, menguning, berbau oli. *KARTU PERIKSA RUMAH KATUP.* Tanggal, jam, paraf. Tiap kartu bernomor urut dan wajib disimpan untuk pemeriksaan; hilang satu, ketahuan.
 
 Suara Pak Harun di luar membicarakan semen untuk pendopo.
 
 Wening melepas karetnya. Kartu enam tahun lalu ada di dekat dasar. September. Jarinya turun baris demi baris. Sepuluh. Sebelas.
 
-*12/9. 22.30. HR.*
+*12/9. 22.30.* Parafnya sebuah H, disusul coretan yang bisa dibaca R, bisa juga B.
 
-Ia memotretnya, memasang karet, menggantung tumpukan itu pada pakunya. Ketika ia berbalik, suara di luar sudah berhenti, dan Pak Harun berdiri di ambang pintu dengan cahaya di belakangnya sehingga wajahnya tidak bisa dibaca.
+Ia memotretnya, memasang karet, menggantung tumpukan itu pada pakunya. Ketika ia berbalik, suara di luar sudah berhenti, dan Pak Harun berdiri di ambang pintu, mengantongi ponselnya.
 
 "Sudah dapat fotonya?"
 
 "Sudah, Pak."
 
-"Bagus." Ia tidak segera menepi dari pintu. "Fotomu yang di ponsel itu, nanti kirim semua ke saya. Biar tidak hilang."
+"Bagus." Ia menepi memberi jalan. "Fotomu yang di ponsel itu, nanti kirim semua ke saya. Biar tidak hilang."
 
 ---
 
 Ia tidak mengirimnya.
 
-Malam itu, di kamar, ia menaruh dua gambar berdampingan. Tulisan Mbah Karso: katup bawah tidak dibuka, ditunggu sampai subuh. Kartu karton: pukul setengah sebelas, seseorang berparaf HR ada di rumah katup, di atas, di samping bak. Orang bisa lupa. Petani tua bisa keliru. Kartu bisa diisi belakangan. Ia menyusun tiga alasan itu dengan teliti, dan tidak satu pun membuatnya mengantuk.
+Malam itu, di kamar, ia menaruh dua gambar berdampingan. Tulisan Mbah Karso: katup bawah tidak dibuka, ditunggu sampai subuh. Kartu karton: pukul setengah sebelas, seseorang berparaf awalan H ada di rumah katup, di atas, di samping bak. Orang bisa lupa. Petani tua bisa keliru. Kartu bisa diisi belakangan. Ia menyusun tiga alasan itu dengan teliti, dan tidak satu pun membuatnya mengantuk.
 
 Ibunya mengetuk pintu dengan segelas wedang jahe.
 

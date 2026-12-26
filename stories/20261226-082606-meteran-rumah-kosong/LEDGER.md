@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 01 | Wening diterima; audit 231 meter, bak diurug 3 minggu lagi; meter 062 berputar malam | Segel dipotong; buku 0412, meter 0961; Wiryo mengelak | Siapa membuka keran; bunyi berubah di bak |
 | 02 | Harun minta baris dikosongkan; Tarno menolak; pesan menyebut Gilang Romadon | Rumah warisan ibu Darsi; Lanang 16, dipanggil Lanang; pesan memperingatkan petugas air | Ejaan Romadon; siapa di ujung telepon Tarno |
-| 03 | Catatan Mbah Karso, pertengkaran didengar Yu Tini, kartu 12/9 22.30 HR; ada orang di dapur | Harun mengaku di katup bawah sejak 22.00; Harun minta semua foto | Sosok di dapur; bidan belum muncul; pipa roda ketiga | tokoh saat ini
+| 03 | Catatan Mbah Karso, pertengkaran didengar Yu Tini, kartu 12/9 22.30 paraf H samar; ada orang di dapur | Harun mengaku di katup bawah sejak 22.00; Harun minta semua foto | Sosok di dapur; bidan belum muncul; pipa roda ketiga | tokoh saat ini
 
 | Tokoh | Lokasi | Pengetahuan | Luka/benda/hubungan |
 |---|---|---|---|

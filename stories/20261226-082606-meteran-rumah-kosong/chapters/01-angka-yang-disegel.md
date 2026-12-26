@@ -14,6 +14,8 @@ Itu kalimat yang membuat Wening menerima uangnya.
 
 Ia pulang ke Sumberwungu sebelas hari lalu dengan satu tas dan selembar surat pemberhentian yang tidak ia tunjukkan kepada siapa pun. Di pabrik, ketika namanya masuk daftar, ia hanya mengangguk. Teman-temannya berteriak di halaman. Ia menandatangani, mengembalikan kartu masuk, dan menunggu bus dengan perasaan aneh bahwa ia sudah bersikap sopan. Ibunya tidak bertanya apa-apa. Ibunya hanya memasak sayur lodeh tiga hari berturut-turut, yang berarti ia tahu.
 
+Sejak SMP Wening tinggal di rumah budenya di kecamatan, lalu di mes pabrik. Sumberwungu hanya ia datangi dua hari tiap Lebaran. Separuh wajah kampung sudah asing baginya, dan separuh lagi mengira ia masih anak yang dulu.
+
 "Jadi begini," kata Pak Harun. Ia membuka sebuah buku panjang bersampul biru, sudutnya lunak karena sering dibalik. "Ada pemeriksaan dari kabupaten. Semua meter harus difoto. Angkanya, nomor serinya, segelnya. Semua, termasuk yang tidak dipakai. Kalau tidak lengkap, bantuan untuk perbaikan pipa ditahan."
 
 "Semua berapa, Pak?"
@@ -52,7 +54,7 @@ Kotak meternya ada di samping teras, tertutup sepotong asbes. Ia menduga akan me
 
 Kacanya bersih.
 
-Itu yang pertama ia sadari, sebelum angkanya. Seratus lebih meteran sehari ini, semuanya perlu diusap. Yang ini tidak. Ia bisa membaca deretan hitam itu tanpa menyentuhnya.
+Itu yang pertama ia sadari, sebelum angkanya. Enam puluh satu meteran sebelumnya, semuanya perlu diusap. Yang ini tidak. Ia bisa membaca deretan hitam itu tanpa menyentuhnya.
 
 *0961.*
 
@@ -62,7 +64,7 @@ Segelnya masih ada: kawat tipis berbandul timah, melingkari sambungan pipa. Teta
 
 "Cari siapa?"
 
-Wening hampir menjatuhkan ponsel. Seorang perempuan tua berkebaya kaus berdiri di jalan setapak, menggendong seikat daun pisang.
+Wening hampir menjatuhkan ponsel. Seorang perempuan tua berkaus lusuh dan berkain jarik berdiri di jalan setapak, menggendong seikat daun pisang.
 
 "Saya catat meter, Yu."
 
@@ -130,4 +132,4 @@ Di bawah deretan angka ada piringan kecil bergerigi. Siang tadi piringan itu dia
 
 Sekarang piringan itu berputar.
 
-Tidak tersendat, tidak bergetar seperti pipa yang kemasukan angin. Berputar rata, sabar, tanpa berhenti. Ia mematikan senter, menahan napas, dan dari balik dinding, sejengkal dari telinganya, di dalam rumah yang jendelanya ditutup koran, terdengar air jatuh ke dalam sesuatu yang dalam.
+Tidak tersendat, tidak bergetar seperti pipa yang kemasukan angin. Berputar rata, sabar, tanpa berhenti. Ia memotretnya sekali, dengan tangan yang tidak patuh. Lalu ia mematikan senter, menahan napas, dan dari balik dinding, sejengkal dari telinganya, di dalam rumah yang jendelanya ditutup koran, terdengar air jatuh ke dalam sesuatu yang dalam.
